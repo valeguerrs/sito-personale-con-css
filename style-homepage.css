@@ -1,0 +1,16 @@
+html {
+    background-image: url("photo-1502252430442-aac78f397426.avif");
+}
+
+.bottone {
+    color: black;
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 4px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.centro-pagina {
+    text-align: center;
+    margin-top: 30vh;
+}

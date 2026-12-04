@@ -1,0 +1,99 @@
+.galleria-about {
+    display: flex;
+    flex-wrap: wrap;         
+    max-width: 850px;
+    margin: 16px 0;
+}
+
+.scheda {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--chiaro);
+    text-align: center;
+    text-decoration: none;
+    color: var(--verde-scuro);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.scheda figure {
+    margin: 0;
+}
+
+.scheda img {
+    display: block;
+    max-width: 100%;
+    max-height: 220px;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+.scheda figcaption {
+    margin-top: 8px;
+}
+
+.scheda:hover {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+    transform: translateY(-4px);
+}
+
+
+@media (max-width: 600px) {
+    .galleria-about {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .scheda {
+        flex: none;
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+
+.tabella-meme {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 600px;
+    margin: 16px 0;
+}
+
+.tabella-meme caption {
+    caption-side: bottom;
+    padding: 8px;
+    font-style: italic;
+}
+
+.tabella-meme th,
+.tabella-meme td {
+    padding: 10px 14px;
+    border: 1px solid var(--verde-chiaro);
+    text-align: left;
+}
+
+.tabella-meme th {
+    background: var(--verde-scuro);
+    color: var(--chiaro);
+}
+
+.tabella-meme td:last-child,
+.tabella-meme th:last-child {
+    text-align: center;
+    white-space: nowrap;
+}
+
+.tabella-meme tbody tr:nth-child(even) {
+    background: rgba(80, 111, 87, 0.12);
+}
+
+.tabella-meme tbody tr:hover {
+    background: rgba(201, 162, 74, 0.25);
+}
+
+.tabella-meme a {
+    color: var(--verde-scuro);
+}

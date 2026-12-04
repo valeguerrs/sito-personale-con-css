@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <title>Contatti</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav class="barra-nav">
+  <ul class="menu">
+    <li class="dropdown">
+      <input type="checkbox" id="apri-menu" class="apri-menu">
+      <label for="apri-menu">Menù ▾</label>
+      <ul class="submenu">
+        <li><a href="index.html">Indice</a></li>
+        <li class="has-sub">
+          <a href="about.html">Chi sono e Passioni ▸</a>
+          <ul class="subsubmenu">
+            <li><a href="Uncinetto.html">Uncinetto</a></li>
+            <li><a href="Das.html">Das</a></li>
+            <li><a href="Cani.html">Cani e gatti</a></li>
+          </ul>
+        </li>
+        <li><a href="contacts.html">Contatti</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    <header>
+        <h1>Contatti</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Mandami una mail...</h2>
+            <p>...non riceverai risposta</p>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+                
+                <label for="email">Indirizzo Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                
+                <label for="messaggio">Messaggio:</label><br>
+                <textarea id="messaggio" name="messaggio" rows="5" required></textarea><br><br>
+                
+                <input type="submit" value="Invia">
+            </form>
+        </section>
+    </main>
+    <footer>
+  <a href="contacts.html">Torna su ↑</a>
+  <p>studentessa di informatica</p>
+    <p>© 2026 Valentina Guerrini</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+</html>
